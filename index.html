@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WhatsApp Chat UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-[#0f172a] flex items-center justify-center min-h-screen">
+
+  <!-- Chat Wrapper -->
+  <div class="w-full max-w-md h-[85vh] bg-[#111b21] rounded-lg shadow-xl flex flex-col overflow-hidden">
+
+    <!-- Header -->
+    <div class="bg-[#202c33] text-white px-4 py-3 flex items-center gap-3">
+      <img src="https://i.pravatar.cc/40?img=32" class="w-10 h-10 rounded-full" />
+      <div class="flex-1">
+        <h2 class="font-semibold text-sm">Riya</h2>
+        <p class="text-xs text-gray-300">online</p>
+      </div>
+      <div class="flex gap-4 text-gray-300">
+        <span>📞</span>
+        <span>🎥</span>
+        <span>⋮</span>
+      </div>
+    </div>
+
+    <!-- Messages Area (ONLY THIS IS BLACK) -->
+    <div class="flex-1 overflow-y-auto p-4 space-y-3 bg-black">
+
+      <!-- Incoming -->
+      <div class="flex">
+        <div class="bg-[#202c33] text-white px-3 py-2 rounded-lg rounded-tl-none max-w-[75%] text-sm">
+          Hi 👋 How are you?
+        </div>
+      </div>
+
+      <!-- Outgoing -->
+      <div class="flex justify-end">
+        <div class="bg-[#005c4b] text-white px-3 py-2 rounded-lg rounded-tr-none max-w-[75%] text-sm">
+          I’m good 😄 What about you?
+        </div>
+      </div>
+
+      <!-- Incoming -->
+      <div class="flex">
+        <div class="bg-[#202c33] text-white px-3 py-2 rounded-lg rounded-tl-none max-w-[75%] text-sm">
+          Doing great! Ready to start the project 🚀
+        </div>
+      </div>
+
+      <!-- Outgoing -->
+      <div class="flex justify-end">
+        <div class="bg-[#005c4b] text-white px-3 py-2 rounded-lg rounded-tr-none max-w-[75%] text-sm">
+          Yes, let’s do it 💻
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Input Box -->
+    <div class="bg-[#202c33] p-3 flex items-center gap-2">
+      <span class="text-gray-400 text-xl">😊</span>
+      <input 
+        type="text" 
+        placeholder="Type a message"
+        class="flex-1 bg-[#2a3942] text-white text-sm px-4 py-2 rounded-full focus:outline-none"
+      />
+      <span class="text-gray-400 text-xl">🎤</span>
+    </div>
+
+  </div>
+
+</body>
+</html>
